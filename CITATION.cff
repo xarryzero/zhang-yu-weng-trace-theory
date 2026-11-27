@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Cite the manuscript for the mathematical results and the software release for the Lean proofs."
+title: "Zhang–Yu–Weng Trilogy of Tenth-Order Noncommutative Trace Extremality"
+type: software
+version: "1.0.0"
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/xarryzero/zhang-yu-weng-trace-theory"
+authors:
+  - family-names: "Zhang"
+    given-names: "Kaizhe"
+    affiliation: "School of Energy and Environment, City University of Hong Kong"
+  - family-names: "Yu"
+    given-names: "Jialong"
+    affiliation: "Guangdong Guangzi International Investment Consultants Group Co., Ltd."
+  - family-names: "Weng"
+    given-names: "Meirui"
+    affiliation: "Beihai No. 5 Middle School"
+keywords:
+  - "matrix trace inequality"
+  - "noncommutative trace theory"
+  - "refined BMV conjecture"
+  - "Householder reflection"
+  - "Hermitian matrix pencils"
+  - "Lean 4"
+  - "exact arithmetic"
+preferred-citation:
+  type: unpublished
+  title: "The Zhang–Yu–Weng Trilogy: Sharp Spectral Bounds, Alternating Extremality and Hermitian Realization in Tenth-Order Noncommutative Trace Theory"
+  year: 2026
+  authors:
+    - family-names: "Zhang"
+      given-names: "Kaizhe"
+      affiliation: "School of Energy and Environment, City University of Hong Kong"
+    - family-names: "Yu"
+      given-names: "Jialong"
+      affiliation: "Guangdong Guangzi International Investment Consultants Group Co., Ltd."
+    - family-names: "Weng"
+      given-names: "Meirui"
+      affiliation: "Beihai No. 5 Middle School"

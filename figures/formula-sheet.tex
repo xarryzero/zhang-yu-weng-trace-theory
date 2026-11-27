@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[paperwidth=210mm,paperheight=212mm,margin=17mm]{geometry}
+\usepackage{xcolor,amsmath,amssymb,graphicx}
+\pagestyle{empty}
+\definecolor{ocean}{HTML}{11665F}
+\definecolor{navy}{HTML}{163C53}
+\setlength{\parindent}{0pt}
+\begin{document}
+{\color{ocean}REFINED BMV \quad / \quad ORDER $(5,5)$}\par\vspace{8pt}
+{\color{navy}\Huge\bfseries When alternation wins}\par\vspace{8pt}
+Five copies of $A$, five of $B$. For these three-dimensional matrices, every ordering has at least the alternating trace.
+\[
+ \color{navy}\boxed{\quad \mathrm{tr}\, W(A,B)\ \geq\ \mathrm{tr}\big((AB)^5\big)
+       \qquad (t^2\geq2)\quad}
+\]
+$A$ and $B$ have independently ordered nonnegative spectra. Their eigenbases differ by the reflection $Q_t=I-2vv^\top/(t^2+2)$, where $v=(t,1,1)^\top$.
+\par\vspace{6pt}
+\[
+c(t)=\frac{800}{3}\frac{t^4(t^2-2)}{(t^2+2)^4}.
+\]
+\includegraphics[width=\linewidth]{coefficient-plot.pdf}
+\par\small The plotted coefficient belongs to the averaged trace gap in the six spectral gaps. Its sign marks the exact threshold of the coefficient test. The sign of the full trace gap below the threshold remains a separate question.
+\end{document}

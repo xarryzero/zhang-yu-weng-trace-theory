@@ -1,0 +1,13 @@
+lean/.lake/
+*.olean
+*.ilean
+*.trace
+*.aux
+*.out
+*.toc
+*.xdv
+__pycache__/
+.venv/
+fresh-kernel/
+.DS_Store
+Thumbs.db

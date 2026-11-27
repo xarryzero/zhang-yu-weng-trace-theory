@@ -1,0 +1,32 @@
+{
+  "title": "Zhang–Yu–Weng Trilogy of Tenth-Order Noncommutative Trace Extremality — Lean 4 and exact certificates",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Zhang, Kaizhe",
+      "affiliation": "School of Energy and Environment, City University of Hong Kong"
+    },
+    {
+      "name": "Yu, Jialong",
+      "affiliation": "Guangdong Guangzi International Investment Consultants Group Co., Ltd."
+    },
+    {
+      "name": "Weng, Meirui",
+      "affiliation": "Beihai No. 5 Middle School"
+    }
+  ],
+  "description": "Lean 4 proofs, exact integer certificates, and independent Python replay for three tenth-order trace results concerning the (5,5) refined Bessis–Moussa–Villani product comparison in dimension three. The project proves a sharp spectral-diameter bound on a fixed slice, an all-word minimization theorem for a Householder reflection family, and real realization on simple Hermitian pencils. Lean verifies 252 words, 26 cyclic classes, 77,468 positive integer coefficients, 126,126 grid identities and the exact reflection threshold. The independent rebuild checked 94 source modules. The two audits agree on all 375 named public theorems and lemmas. Kaizhe Zhang, Jialong Yu, and Meirui Weng contributed equally.",
+  "keywords": [
+    "matrix trace inequality",
+    "noncommutative trace theory",
+    "refined BMV conjecture",
+    "Householder reflection",
+    "Hermitian matrix pencils",
+    "Lean 4",
+    "exact arithmetic"
+  ],
+  "related_identifiers": []
+}

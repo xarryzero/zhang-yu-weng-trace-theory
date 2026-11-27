@@ -1,0 +1,3134 @@
+{
+  "named_public_theorems": 375,
+  "source_modules": 93,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": {
+    "BMV55.Archive55.certBounded": {
+      "module": "ZYWWordsCertificate",
+      "line": 74,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.certFits": {
+      "module": "ZYWWordsCertificate",
+      "line": 71,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.certPos": {
+      "module": "ZYWWordsCertificate",
+      "line": 77,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.cert_strict": {
+      "module": "ZYWWordsStrict",
+      "line": 75,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.class_count": {
+      "module": "ZYWWordsArchive",
+      "line": 1145,
+      "axioms": []
+    },
+    "BMV55.Archive55.class_scores": {
+      "module": "ZYWWordsArchive",
+      "line": 1152,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.class_widths": {
+      "module": "ZYWWordsArchive",
+      "line": 1184,
+      "axioms": []
+    },
+    "BMV55.Archive55.fast_eq": {
+      "module": "ZYWWordsCertificate",
+      "line": 100,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.monomial_le": {
+      "module": "ZYWWordsStrict",
+      "line": 41,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.nonzero_classes": {
+      "module": "ZYWWordsArchive",
+      "line": 1182,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.packed_certificate": {
+      "module": "ZYWWordsCertificate",
+      "line": 113,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.positive_count": {
+      "module": "ZYWWordsArchive",
+      "line": 1180,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.slots": {
+      "module": "ZYWWordsArchive",
+      "line": 1187,
+      "axioms": []
+    },
+    "BMV55.Archive55.value_lt": {
+      "module": "ZYWWordsCertificate",
+      "line": 15,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Archive55.verified00": {
+      "module": "ZYWWordsArchive",
+      "line": 66,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified01": {
+      "module": "ZYWWordsArchive",
+      "line": 109,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified02": {
+      "module": "ZYWWordsArchive",
+      "line": 152,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified03": {
+      "module": "ZYWWordsArchive",
+      "line": 195,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified04": {
+      "module": "ZYWWordsArchive",
+      "line": 238,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified05": {
+      "module": "ZYWWordsArchive",
+      "line": 281,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified06": {
+      "module": "ZYWWordsArchive",
+      "line": 324,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified07": {
+      "module": "ZYWWordsArchive",
+      "line": 367,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified08": {
+      "module": "ZYWWordsArchive",
+      "line": 410,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified09": {
+      "module": "ZYWWordsArchive",
+      "line": 453,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified10": {
+      "module": "ZYWWordsArchive",
+      "line": 496,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified11": {
+      "module": "ZYWWordsArchive",
+      "line": 539,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified12": {
+      "module": "ZYWWordsArchive",
+      "line": 582,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified13": {
+      "module": "ZYWWordsArchive",
+      "line": 625,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified14": {
+      "module": "ZYWWordsArchive",
+      "line": 668,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified15": {
+      "module": "ZYWWordsArchive",
+      "line": 711,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified16": {
+      "module": "ZYWWordsArchive",
+      "line": 754,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified17": {
+      "module": "ZYWWordsArchive",
+      "line": 797,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified18": {
+      "module": "ZYWWordsArchive",
+      "line": 840,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified19": {
+      "module": "ZYWWordsArchive",
+      "line": 883,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified20": {
+      "module": "ZYWWordsArchive",
+      "line": 926,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified21": {
+      "module": "ZYWWordsArchive",
+      "line": 969,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified22": {
+      "module": "ZYWWordsArchive",
+      "line": 1012,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified23": {
+      "module": "ZYWWordsArchive",
+      "line": 1055,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified24": {
+      "module": "ZYWWordsArchive",
+      "line": 1098,
+      "axioms": []
+    },
+    "BMV55.Archive55.verified25": {
+      "module": "ZYWWordsArchive",
+      "line": 1141,
+      "axioms": []
+    },
+    "BMV55.Chamber.diameter_attained": {
+      "module": "Chamber",
+      "line": 265,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Chamber.normalized_attainment": {
+      "module": "SharpResult",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Chamber.normalized_diameter": {
+      "module": "SharpResult",
+      "line": 8,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Chamber.normalized_equality_iff": {
+      "module": "ZYWDiameter",
+      "line": 5,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Chamber.product_bound": {
+      "module": "Chamber",
+      "line": 251,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Chamber.sharp_constant_maximal": {
+      "module": "SharpResult",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Chamber.sharp_diameter": {
+      "module": "Chamber",
+      "line": 257,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Chamber.trace_gap": {
+      "module": "Chamber",
+      "line": 245,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ChamberInput.chamber_psd": {
+      "module": "ChamberPSD",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ChamberInput.frame_decomposition": {
+      "module": "ChamberPSD",
+      "line": 19,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ChamberInput.frame_orthogonal": {
+      "module": "ChamberPSD",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ChamberInput.negative_both_bases": {
+      "module": "ChamberPSD",
+      "line": 41,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ChamberInput.normalized_characteristic_determinant": {
+      "module": "ZYWWordsSpectrum",
+      "line": 5,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ChamberInput.normalized_characteristic_roots": {
+      "module": "ZYWWordsSpectrum",
+      "line": 10,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.balanced_real_representative": {
+      "module": "Balanced",
+      "line": 9,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.diag_nonneg": {
+      "module": "Main",
+      "line": 7,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.endpoint": {
+      "module": "Fiber",
+      "line": 31,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.eval_fifth": {
+      "module": "Comparison",
+      "line": 36,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.eval_pencil": {
+      "module": "Comparison",
+      "line": 26,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.fifth_real_representative": {
+      "module": "Comparison",
+      "line": 62,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.fifth_trace_real": {
+      "module": "ZYWRealization",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.herm_coordinates": {
+      "module": "ZYWRealization",
+      "line": 8,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.herm_det": {
+      "module": "Main",
+      "line": 12,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.herm_real_symmetric": {
+      "module": "Main",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.pencil_at_zero": {
+      "module": "Comparison",
+      "line": 54,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.phase_le": {
+      "module": "Comparison",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.psd_fifth_representative": {
+      "module": "Main",
+      "line": 27,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.real_edges": {
+      "module": "Fiber",
+      "line": 16,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.realization": {
+      "module": "ZYWRealization",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.tri_cast": {
+      "module": "Comparison",
+      "line": 21,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Fiber.tri_real": {
+      "module": "Comparison",
+      "line": 50,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.HillarJohnson.inputs_psd": {
+      "module": "HillarJohnson",
+      "line": 10,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.HillarJohnson.outside_alternating": {
+      "module": "HillarJohnson",
+      "line": 31,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.HillarJohnson.outside_family_failure": {
+      "module": "HillarJohnson",
+      "line": 33,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.HillarJohnson.outside_word": {
+      "module": "HillarJohnson",
+      "line": 27,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.IntegerReplay.cast_Di": {
+      "module": "ZYWIntegerReplay",
+      "line": 26,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.IntegerReplay.cast_Fi": {
+      "module": "ZYWIntegerReplay",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.IntegerReplay.cast_eval": {
+      "module": "ZYWIntegerReplay",
+      "line": 13,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.IntegerReplay.cast_tr": {
+      "module": "ZYWIntegerReplay",
+      "line": 34,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.IntegerReplay.cast_vals": {
+      "module": "ZYWIntegerReplay",
+      "line": 45,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.IntegerReplay.integral_replay_from_expansion": {
+      "module": "ZYWIntegerReplay",
+      "line": 58,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.IntegerReplay.map_eval": {
+      "module": "ZYWIntegerReplay",
+      "line": 37,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.alt311311": {
+      "module": "ZYWThresholdAlt",
+      "line": 493,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.alt_ten": {
+      "module": "ZYWThresholdSeries",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.apply_add": {
+      "module": "ZYWThresholdSeries",
+      "line": 24,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.mean311311": {
+      "module": "ZYWThresholdMean",
+      "line": 1507,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.mono_at": {
+      "module": "ZYWThresholdSeries",
+      "line": 17,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.spreadA": {
+      "module": "ZYWThresholdSeries",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.spreadB": {
+      "module": "ZYWThresholdSeries",
+      "line": 27,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.succ0": {
+      "module": "ZYWThresholdSeries",
+      "line": 36,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.succ1": {
+      "module": "ZYWThresholdSeries",
+      "line": 46,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.succ2": {
+      "module": "ZYWThresholdSeries",
+      "line": 56,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.succ3": {
+      "module": "ZYWThresholdSeries",
+      "line": 66,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.succ4": {
+      "module": "ZYWThresholdSeries",
+      "line": 76,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.succ5": {
+      "module": "ZYWThresholdSeries",
+      "line": 86,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.wleft": {
+      "module": "ZYWThresholdSeries",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.wright": {
+      "module": "ZYWThresholdSeries",
+      "line": 22,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.zero0": {
+      "module": "ZYWThresholdSeries",
+      "line": 29,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.zero1": {
+      "module": "ZYWThresholdSeries",
+      "line": 39,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.zero2": {
+      "module": "ZYWThresholdSeries",
+      "line": 49,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.zero3": {
+      "module": "ZYWThresholdSeries",
+      "line": 59,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.zero4": {
+      "module": "ZYWThresholdSeries",
+      "line": 69,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Mixed.zero5": {
+      "module": "ZYWThresholdSeries",
+      "line": 79,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.alternating_equality": {
+      "module": "ZYWWordsLift",
+      "line": 36,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.classify": {
+      "module": "ZYWWords",
+      "line": 123,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.commuting_equality": {
+      "module": "ZYWWordsLift",
+      "line": 56,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.disjoint_representatives": {
+      "module": "ZYWWords",
+      "line": 137,
+      "axioms": []
+    },
+    "BMV55.Necklace.distinct_literal_words": {
+      "module": "ZYWWordsCoverage",
+      "line": 7,
+      "axioms": []
+    },
+    "BMV55.Necklace.enumerate_sum": {
+      "module": "ZYWWordsLift",
+      "line": 80,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.eval_alternating": {
+      "module": "ZYWWordsLift",
+      "line": 11,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.eval_append": {
+      "module": "ZYWWords",
+      "line": 15,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.eval_as": {
+      "module": "ZYWWords",
+      "line": 32,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.eval_expand": {
+      "module": "ZYWWords",
+      "line": 38,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.eval_when_commuting": {
+      "module": "ZYWWordsLift",
+      "line": 41,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.literal_word_sum": {
+      "module": "ZYWWordsLift",
+      "line": 93,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.lower_of_representatives": {
+      "module": "ZYWWordsLift",
+      "line": 16,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.mem_allWords": {
+      "module": "ZYWWords",
+      "line": 87,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.mem_cube": {
+      "module": "ZYWWords",
+      "line": 77,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.necklace_count": {
+      "module": "ZYWWords",
+      "line": 118,
+      "axioms": []
+    },
+    "BMV55.Necklace.orbit_sizes": {
+      "module": "ZYWWordsCoverage",
+      "line": 12,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.representative_balanced": {
+      "module": "ZYWWordsCoverage",
+      "line": 14,
+      "axioms": []
+    },
+    "BMV55.Necklace.representative_mem": {
+      "module": "ZYWWords",
+      "line": 120,
+      "axioms": []
+    },
+    "BMV55.Necklace.strict_of_representatives": {
+      "module": "ZYWWordsLift",
+      "line": 24,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.trace_classify": {
+      "module": "ZYWWords",
+      "line": 130,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.trace_cut": {
+      "module": "ZYWWords",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Necklace.word_count": {
+      "module": "ZYWWords",
+      "line": 117,
+      "axioms": []
+    },
+    "BMV55.Normalization.normalized_eq": {
+      "module": "Normalized",
+      "line": 32,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Normalization.normalized_iff": {
+      "module": "Normalized",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Normalization.scale_gap": {
+      "module": "Normalized",
+      "line": 16,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Normalization.scale_words": {
+      "module": "Normalized",
+      "line": 6,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.archive_identity": {
+      "module": "ZYWIdentity",
+      "line": 33,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked00": {
+      "module": "ZYWPackedCase00",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked01": {
+      "module": "ZYWPackedCase01",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked02": {
+      "module": "ZYWPackedCase02",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked03": {
+      "module": "ZYWPackedCase03",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked04": {
+      "module": "ZYWPackedCase04",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked05": {
+      "module": "ZYWPackedCase05",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked06": {
+      "module": "ZYWPackedCase06",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked07": {
+      "module": "ZYWPackedCase07",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked08": {
+      "module": "ZYWPackedCase08",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked09": {
+      "module": "ZYWPackedCase09",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked10": {
+      "module": "ZYWPackedCase10",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked11": {
+      "module": "ZYWPackedCase11",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked12": {
+      "module": "ZYWPackedCase12",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked13": {
+      "module": "ZYWPackedCase13",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked14": {
+      "module": "ZYWPackedCase14",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked15": {
+      "module": "ZYWPackedCase15",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked16": {
+      "module": "ZYWPackedCase16",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked17": {
+      "module": "ZYWPackedCase17",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked18": {
+      "module": "ZYWPackedCase18",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked19": {
+      "module": "ZYWPackedCase19",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked20": {
+      "module": "ZYWPackedCase20",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked21": {
+      "module": "ZYWPackedCase21",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked22": {
+      "module": "ZYWPackedCase22",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked23": {
+      "module": "ZYWPackedCase23",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked24": {
+      "module": "ZYWPackedCase24",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.checked25": {
+      "module": "ZYWPackedCase25",
+      "line": 6,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.coordinate_stride": {
+      "module": "ZYWPackedMatrix",
+      "line": 23,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.identity_from_integer_check": {
+      "module": "ZYWIdentityBridge",
+      "line": 13,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.p_shift": {
+      "module": "ZYWPackedMatrix",
+      "line": 69,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.p_trace": {
+      "module": "ZYWPackedMatrix",
+      "line": 90,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.packed_defect": {
+      "module": "ZYWPackedMatrix",
+      "line": 97,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.pv_dact": {
+      "module": "ZYWPackedMatrix",
+      "line": 71,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.pv_hact": {
+      "module": "ZYWPackedMatrix",
+      "line": 78,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.pv_run": {
+      "module": "ZYWPackedMatrix",
+      "line": 81,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.shiftInt_spec": {
+      "module": "ZYWPackedMatrix",
+      "line": 16,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PackedMatrix.widths_agree": {
+      "module": "ZYWIdentityBridge",
+      "line": 8,
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    "BMV55.PrincipalAngles.all_match": {
+      "module": "ZYWPrincipalAngles",
+      "line": 51,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PrincipalAngles.ev_power1": {
+      "module": "ZYWPrincipalAngles",
+      "line": 79,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PrincipalAngles.numer_exact": {
+      "module": "ZYWPrincipalFormula",
+      "line": 11,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PrincipalAngles.principal_angle_formula": {
+      "module": "ZYWPrincipalFormula",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.PrincipalAngles.pure_column": {
+      "module": "ZYWPrincipalAngles",
+      "line": 86,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.Good.mult": {
+      "module": "ZYWAlgebraDegree",
+      "line": 16,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.Good.relax": {
+      "module": "ZYWAlgebraDegree",
+      "line": 9,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.Good.shifts": {
+      "module": "ZYWAlgebraDegree",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.Good.sum": {
+      "module": "ZYWAlgebraDegree",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.bound_add": {
+      "module": "ZYWAlgebraBounds",
+      "line": 64,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.bound_c": {
+      "module": "ZYWAlgebraBounds",
+      "line": 31,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Radix.bound_scale": {
+      "module": "ZYWAlgebraBounds",
+      "line": 82,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.bound_shift": {
+      "module": "ZYWAlgebraBounds",
+      "line": 116,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.bound_z": {
+      "module": "ZYWAlgebraBounds",
+      "line": 21,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Radix.bounded_mono": {
+      "module": "ZYWAlgebraBounds",
+      "line": 13,
+      "axioms": []
+    },
+    "BMV55.Radix.cast_packed": {
+      "module": "ZYWWordsPacking",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.fits_add": {
+      "module": "ZYWAlgebraBounds",
+      "line": 58,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.fits_c": {
+      "module": "ZYWAlgebraBounds",
+      "line": 23,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Radix.fits_mono": {
+      "module": "ZYWAlgebraBounds",
+      "line": 7,
+      "axioms": []
+    },
+    "BMV55.Radix.fits_scale": {
+      "module": "ZYWAlgebraBounds",
+      "line": 72,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.fits_shift": {
+      "module": "ZYWAlgebraBounds",
+      "line": 94,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.fits_z": {
+      "module": "ZYWAlgebraBounds",
+      "line": 19,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Radix.good_DA": {
+      "module": "ZYWAlgebraDegree",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.good_DB": {
+      "module": "ZYWAlgebraDegree",
+      "line": 32,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.good_H": {
+      "module": "ZYWAlgebraDegree",
+      "line": 40,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.good_defect": {
+      "module": "ZYWAlgebraDegree",
+      "line": 73,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.good_run": {
+      "module": "ZYWAlgebraDegree",
+      "line": 51,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.good_trace": {
+      "module": "ZYWAlgebraDegree",
+      "line": 64,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.kronecker_equal": {
+      "module": "ZYWWordsPacking",
+      "line": 53,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.kronecker_zero": {
+      "module": "ZYWWordsKronecker",
+      "line": 63,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.packed_abs_lt": {
+      "module": "ZYWWordsKronecker",
+      "line": 35,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.packed_add": {
+      "module": "ZYWWordsPacking",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.packed_constant": {
+      "module": "ZYWWordsPacking",
+      "line": 49,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.packed_scale": {
+      "module": "ZYWWordsPacking",
+      "line": 35,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.packed_shift": {
+      "module": "ZYWWordsPacking",
+      "line": 40,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.packed_zero": {
+      "module": "ZYWWordsPacking",
+      "line": 45,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.zero_coefficients": {
+      "module": "ZYWWordsRadix",
+      "line": 12,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Radix.zero_polynomial": {
+      "module": "ZYWWordsRadix",
+      "line": 29,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.B_psd": {
+      "module": "ZYWWordsFrame",
+      "line": 49,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.D_psd": {
+      "module": "ZYWWordsFrame",
+      "line": 41,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.Q_householder": {
+      "module": "ZYWWordsFrame",
+      "line": 22,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.Q_orthogonal": {
+      "module": "ZYWWordsFrame",
+      "line": 33,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.Q_symmetric": {
+      "module": "ZYWWordsFrame",
+      "line": 29,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.commute_iff_strata": {
+      "module": "ZYWStrata",
+      "line": 77,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.denominator_pos": {
+      "module": "ZYWWordsFrame",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.witness_nonneg": {
+      "module": "ZYWStrata",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.witness_zero_iff": {
+      "module": "ZYWStrata",
+      "line": 22,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ReflectionFrame.witness_zero_iff_commute": {
+      "module": "ZYWStrata",
+      "line": 106,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.S_symm": {
+      "module": "ZYWThresholdResult",
+      "line": 19,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.T_symm": {
+      "module": "ZYWThresholdResult",
+      "line": 22,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.all_coefficients_nonnegative_iff": {
+      "module": "ZYWThresholdFinal",
+      "line": 7,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.alternating_value": {
+      "module": "ZYWThresholdSuffices",
+      "line": 13,
+      "axioms": [
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.coeff_nonnegative_of_witness": {
+      "module": "ZYWThresholdWitness",
+      "line": 52,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.coeff_tracePolynomial": {
+      "module": "ZYWThresholdWitness",
+      "line": 28,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.coefficient_nonnegative_iff": {
+      "module": "ZYWThresholdResult",
+      "line": 32,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.coefficientwise_iff_from_archive": {
+      "module": "ZYWThresholdCertified",
+      "line": 6,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.coefficientwise_iff_from_classes": {
+      "module": "ZYWThresholdSuffices",
+      "line": 84,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.coefficientwise_of_positive_classes": {
+      "module": "ZYWThresholdSuffices",
+      "line": 67,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.commuting_monos": {
+      "module": "ZYWThresholdZero",
+      "line": 21,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.denom_pos": {
+      "module": "ZYWThreshold",
+      "line": 11,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.eval_coords": {
+      "module": "ZYWThresholdPositive",
+      "line": 56,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.eval_reify": {
+      "module": "ZYWThresholdPositive",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.eval_tracePolynomial": {
+      "module": "ZYWThresholdWitness",
+      "line": 39,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.evaluate_a": {
+      "module": "ZYWThresholdEvaluation",
+      "line": 28,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.evaluate_b": {
+      "module": "ZYWThresholdEvaluation",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.evaluate_model": {
+      "module": "ZYWThresholdEvaluation",
+      "line": 42,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.evaluate_mono": {
+      "module": "ZYWThresholdEvaluation",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.evaluate_word": {
+      "module": "ZYWThresholdSuffices",
+      "line": 8,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.exact_critical_parameters": {
+      "module": "ZYWThresholdBoundary",
+      "line": 6,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.exponent_inj": {
+      "module": "ZYWThresholdWitness",
+      "line": 11,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.gap_decomposition": {
+      "module": "ZYWThresholdEvaluation",
+      "line": 24,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.good_C": {
+      "module": "ZYWThresholdPositive",
+      "line": 7,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.good_X": {
+      "module": "ZYWThresholdPositive",
+      "line": 10,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.good_add": {
+      "module": "ZYWThresholdPositive",
+      "line": 12,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.good_coords": {
+      "module": "ZYWThresholdPositive",
+      "line": 51,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.good_mul": {
+      "module": "ZYWThresholdPositive",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.good_reify": {
+      "module": "ZYWThresholdPositive",
+      "line": 32,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.good_zero": {
+      "module": "ZYWThresholdPositive",
+      "line": 6,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.mixed_projector_entries": {
+      "module": "ZYWThresholdResult",
+      "line": 12,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.nonnegative_coefficients_only_if": {
+      "module": "ZYWThresholdEvaluation",
+      "line": 51,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.ordered_reflection_zero_commutes": {
+      "module": "ZYWThresholdZero",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.physical_defect": {
+      "module": "ZYWThresholdSuffices",
+      "line": 19,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.pointwise_word_good": {
+      "module": "ZYWThresholdSuffices",
+      "line": 33,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.reflection_entry_formula": {
+      "module": "ZYWThreshold",
+      "line": 53,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.reflection_threshold": {
+      "module": "ZYWThresholdResult",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.representative_count": {
+      "module": "ZYWThresholdSuffices",
+      "line": 17,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.scalar15": {
+      "module": "ZYWThresholdTraces",
+      "line": 84,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.scalar35": {
+      "module": "ZYWThresholdTraces",
+      "line": 88,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.scalar4200": {
+      "module": "ZYWThresholdTraces",
+      "line": 92,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.scalar5": {
+      "module": "ZYWThresholdTraces",
+      "line": 80,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.signed_threshold_even": {
+      "module": "ZYWThresholdBoundary",
+      "line": 21,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.sum_length_bound": {
+      "module": "ZYWThresholdSuffices",
+      "line": 57,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trPRST": {
+      "module": "ZYWThresholdTraces",
+      "line": 8,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trPRTS": {
+      "module": "ZYWThresholdTraces",
+      "line": 11,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trPSRT": {
+      "module": "ZYWThresholdTraces",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trPSTR": {
+      "module": "ZYWThresholdTraces",
+      "line": 17,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trPTRS": {
+      "module": "ZYWThresholdTraces",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trPTSR": {
+      "module": "ZYWThresholdTraces",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trRPST": {
+      "module": "ZYWThresholdTraces",
+      "line": 26,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trRPTS": {
+      "module": "ZYWThresholdTraces",
+      "line": 29,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trRSPT": {
+      "module": "ZYWThresholdTraces",
+      "line": 32,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trRSTP": {
+      "module": "ZYWThresholdTraces",
+      "line": 35,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trRTPS": {
+      "module": "ZYWThresholdTraces",
+      "line": 38,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trRTSP": {
+      "module": "ZYWThresholdTraces",
+      "line": 41,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trSPRT": {
+      "module": "ZYWThresholdTraces",
+      "line": 44,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trSPTR": {
+      "module": "ZYWThresholdTraces",
+      "line": 47,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trSRPT": {
+      "module": "ZYWThresholdTraces",
+      "line": 50,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trSRTP": {
+      "module": "ZYWThresholdTraces",
+      "line": 53,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trSTPR": {
+      "module": "ZYWThresholdTraces",
+      "line": 56,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trSTRP": {
+      "module": "ZYWThresholdTraces",
+      "line": 59,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trTPRS": {
+      "module": "ZYWThresholdTraces",
+      "line": 62,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trTPSR": {
+      "module": "ZYWThresholdTraces",
+      "line": 65,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trTRPS": {
+      "module": "ZYWThresholdTraces",
+      "line": 68,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trTRSP": {
+      "module": "ZYWThresholdTraces",
+      "line": 71,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trTSPR": {
+      "module": "ZYWThresholdTraces",
+      "line": 74,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.trTSRP": {
+      "module": "ZYWThresholdTraces",
+      "line": 77,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.tracePoly_single": {
+      "module": "ZYWThresholdWitness",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.value_neg_iff": {
+      "module": "ZYWThreshold",
+      "line": 26,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.value_nonneg_iff": {
+      "module": "ZYWThreshold",
+      "line": 12,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.value_pos_iff": {
+      "module": "ZYWThreshold",
+      "line": 33,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.value_zero_iff": {
+      "module": "ZYWThreshold",
+      "line": 28,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.wordSum_commuting": {
+      "module": "ZYWThresholdZero",
+      "line": 7,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Threshold.zero_all_coefficients": {
+      "module": "ZYWThresholdZero",
+      "line": 40,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Trilogy.alternation": {
+      "module": "ZYWAlternationTheorem",
+      "line": 8,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Trilogy.exact_grid_replay": {
+      "module": "ZYWGridReplay",
+      "line": 9,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Trilogy.from_expansion": {
+      "module": "ZYWAlternationLift",
+      "line": 6,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Trilogy.integral_grid_replay": {
+      "module": "ZYWGridReplay",
+      "line": 24,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.Trilogy.strict_alternation": {
+      "module": "ZYWAlternationTheorem",
+      "line": 16,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.D_S": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 56,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.F_S": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 59,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.allVals_nonnegative": {
+      "module": "ZYWAlgebraLift",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.clear_B": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 62,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.defect_cleared": {
+      "module": "ZYWAlgebraEndpoint",
+      "line": 68,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.equalTrace_of_S": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 87,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.ev_add": {
+      "module": "ZYWAlgebraPoly",
+      "line": 70,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.ev_c": {
+      "module": "ZYWAlgebraPoly",
+      "line": 56,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.ev_mul": {
+      "module": "ZYWAlgebraPoly",
+      "line": 104,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.ev_neg": {
+      "module": "ZYWAlgebraPoly",
+      "line": 75,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.ev_nonneg": {
+      "module": "ZYWAlgebraPoly",
+      "line": 116,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.ev_scale": {
+      "module": "ZYWAlgebraPoly",
+      "line": 144,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.ev_shift": {
+      "module": "ZYWAlgebraPoly",
+      "line": 158,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.ev_var": {
+      "module": "ZYWAlgebraPoly",
+      "line": 133,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.ev_z": {
+      "module": "ZYWAlgebraPoly",
+      "line": 55,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.eval_intertwine": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 77,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.eval_scaleB": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 70,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.eval_traceP": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 37,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.matrix_sign_lift": {
+      "module": "ZYWAlgebraLift",
+      "line": 40,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.physical_defect": {
+      "module": "ZYWAlgebraLift",
+      "line": 8,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.physical_trace": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 97,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.physical_trace_all": {
+      "module": "ZYWAlgebraEndpoint",
+      "line": 44,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.replay_grid_card": {
+      "module": "ZYWAlgebraEndpoint",
+      "line": 81,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.simplex_node_count": {
+      "module": "ZYWAlgebraEndpoint",
+      "line": 79,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.traceP_cleared": {
+      "module": "ZYWAlgebraEndpoint",
+      "line": 61,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.vec_diagAct": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.vec_houseAct": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.ZYWAlgebra.vec_run": {
+      "module": "ZYWAlgebraSemantics",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.alternating_one": {
+      "module": "Witness",
+      "line": 55,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.alternating_real_difference": {
+      "module": "Witness",
+      "line": 60,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.alternating_zero": {
+      "module": "Witness",
+      "line": 51,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.cubic_matrix": {
+      "module": "Moments",
+      "line": 13,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.cubic_trace": {
+      "module": "Moments",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.det_cyclic3": {
+      "module": "Coordinates",
+      "line": 19,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.det_pencil_cyclic3": {
+      "module": "Coordinates",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.det_shift": {
+      "module": "Moments",
+      "line": 7,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.equal_balanced_words": {
+      "module": "Extraction",
+      "line": 73,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.map_wordSum": {
+      "module": "Words",
+      "line": 11,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.mixed_det": {
+      "module": "Coordinates",
+      "line": 45,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.mixed_e2": {
+      "module": "Coordinates",
+      "line": 39,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.mixed_trace": {
+      "module": "Coordinates",
+      "line": 33,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.newton5": {
+      "module": "BMV55",
+      "line": 13,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.power5_antitone": {
+      "module": "BMV55",
+      "line": 40,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.power5_difference": {
+      "module": "BMV55",
+      "line": 19,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.power5_slope_lower": {
+      "module": "BMV55",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.power5_strict": {
+      "module": "BMV55",
+      "line": 48,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.psd_complex_transfer": {
+      "module": "PositiveTransfer",
+      "line": 47,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.psd_of_nonsingular_shifts": {
+      "module": "PositiveTransfer",
+      "line": 9,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.psd_shift_nonzero": {
+      "module": "PositiveTransfer",
+      "line": 27,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.psd_transfer": {
+      "module": "PositiveTransfer",
+      "line": 39,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.realize_apply": {
+      "module": "Witness",
+      "line": 16,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.same_pencil": {
+      "module": "Witness",
+      "line": 44,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.same_word55": {
+      "module": "Words",
+      "line": 316,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.second_invariant_bound": {
+      "module": "BMV55",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.shifted_trace_power": {
+      "module": "Moments",
+      "line": 43,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.square_trace": {
+      "module": "Moments",
+      "line": 26,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.trace_fifth_matrix": {
+      "module": "Coordinates",
+      "line": 53,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.trace_power_congr": {
+      "module": "Moments",
+      "line": 31,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.trace_realize": {
+      "module": "Witness",
+      "line": 57,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.witness_psd": {
+      "module": "Witness",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.wordTrace0": {
+      "module": "Words",
+      "line": 164,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BMV55.wordTrace1": {
+      "module": "Words",
+      "line": 312,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CubicMoments.all_power_sums": {
+      "module": "CubicMoments",
+      "line": 55,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CubicMoments.all_power_sums_strict": {
+      "module": "CubicMoments",
+      "line": 72,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CubicMoments.annihilation": {
+      "module": "CubicMoments",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CubicMoments.diff0": {
+      "module": "CubicMoments",
+      "line": 47,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CubicMoments.diff1": {
+      "module": "CubicMoments",
+      "line": 48,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CubicMoments.diff2": {
+      "module": "CubicMoments",
+      "line": 50,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CubicMoments.forcing": {
+      "module": "CubicMoments",
+      "line": 26,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CubicMoments.propagate": {
+      "module": "CubicMoments",
+      "line": 37,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CubicMoments.step_cube": {
+      "module": "CubicMoments",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ZYW.Interpolation.atPair_sub": {
+      "module": "ZYWGridUniqueness",
+      "line": 53,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ZYW.Interpolation.atTime_sub": {
+      "module": "ZYWGridUniqueness",
+      "line": 51,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ZYW.Interpolation.grid_unisolvent": {
+      "module": "ZYWGridUniqueness",
+      "line": 58,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ZYW.Interpolation.grid_zero": {
+      "module": "ZYWGridUniqueness",
+      "line": 41,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ZYW.Interpolation.product_grid_unique": {
+      "module": "ZYWInterpolation",
+      "line": 113,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ZYW.Interpolation.reflection_nodes_complete": {
+      "module": "ZYWInterpolation",
+      "line": 104,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ZYW.Interpolation.shiftedNodes_card": {
+      "module": "ZYWInterpolation",
+      "line": 103,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ZYW.Interpolation.simplex_coefficients": {
+      "module": "ZYWInterpolation",
+      "line": 12,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ZYW.Interpolation.time_coefficients": {
+      "module": "ZYWGridUniqueness",
+      "line": 9,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+name = "bmv55"
+version = "0.1.0"
+defaultTargets = ["BMV55"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "BMV55"
+roots = ["Audit", "BMV55", "Balanced", "Chamber", "ChamberPSD", "Comparison", "Coordinates", "CubicMoments", "Extraction", "Fiber", "HillarJohnson", "Main", "Moments", "Normalized", "PositiveTransfer", "ReleaseAudit", "SharpResult", "Witness", "Words", "ZYWAlgebraBounds", "ZYWAlgebraDegree", "ZYWAlgebraEndpoint", "ZYWAlgebraLift", "ZYWAlgebraModel", "ZYWAlgebraPoly", "ZYWAlgebraSemantics", "ZYWAlternationLift", "ZYWAlternationTheorem", "ZYWBoundsDefs", "ZYWDiameter", "ZYWGridReplay", "ZYWGridUniqueness", "ZYWIdentity", "ZYWIdentityBridge", "ZYWIntegerReplay", "ZYWInterpolation", "ZYWPackedCase00", "ZYWPackedCase01", "ZYWPackedCase02", "ZYWPackedCase03", "ZYWPackedCase04", "ZYWPackedCase05", "ZYWPackedCase06", "ZYWPackedCase07", "ZYWPackedCase08", "ZYWPackedCase09", "ZYWPackedCase10", "ZYWPackedCase11", "ZYWPackedCase12", "ZYWPackedCase13", "ZYWPackedCase14", "ZYWPackedCase15", "ZYWPackedCase16", "ZYWPackedCase17", "ZYWPackedCase18", "ZYWPackedCase19", "ZYWPackedCase20", "ZYWPackedCase21", "ZYWPackedCase22", "ZYWPackedCase23", "ZYWPackedCase24", "ZYWPackedCase25", "ZYWPackedMatrix", "ZYWPrincipalAngles", "ZYWPrincipalFormula", "ZYWPublicAudit", "ZYWRealization", "ZYWStrata", "ZYWThreshold", "ZYWThresholdAlt", "ZYWThresholdBoundary", "ZYWThresholdCertified", "ZYWThresholdEvaluation", "ZYWThresholdFinal", "ZYWThresholdMean", "ZYWThresholdPositive", "ZYWThresholdResult", "ZYWThresholdSeries", "ZYWThresholdSuffices", "ZYWThresholdTraces", "ZYWThresholdWitness", "ZYWThresholdZero", "ZYWTrilogy", "ZYWWords", "ZYWWordsArchive", "ZYWWordsCertificate", "ZYWWordsCoverage", "ZYWWordsFrame", "ZYWWordsKronecker", "ZYWWordsLift", "ZYWWordsPacking", "ZYWWordsRadix", "ZYWWordsSpectrum", "ZYWWordsStrict"]

@@ -1,0 +1,132 @@
+\documentclass[11pt]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,graphicx,hyperref}
+\definecolor{ink}{HTML}{163C53}
+\hypersetup{colorlinks=true,allcolors=ink,pdftitle={The Zhang--Yu--Weng Trilogy: Sharp Spectral Bounds, Alternating Extremality and Hermitian Realization in Tenth-Order Noncommutative Trace Theory},pdfauthor={Kaizhe Zhang, Jialong Yu and Meirui Weng}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\dg}{\operatorname{diag}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\mean}{\mathcal M}
+\title{\color{ink}\Large\bfseries The Zhang--Yu--Weng Trilogy:\\Sharp Spectral Bounds, Alternating Extremality and Hermitian Realization in Tenth-Order Noncommutative Trace Theory}
+\author{\normalsize Kaizhe Zhang$^{1,*}$ \qquad Jialong Yu$^{2,*}$ \qquad Meirui Weng$^{3,*}$\\[5pt]
+\footnotesize $^1$School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China\\
+\footnotesize $^2$Guangdong Guangzi International Investment Consultants Group Co., Ltd., Guangzhou, China\\
+\footnotesize $^3$Beihai No.~5 Middle School, Beihai, China\\[3pt]\footnotesize $^*$Equal contributions and joint first authorship.}
+\date{\small Research preprint v1.0.0 \quad $\cdot$ \quad November 2026}
+\begin{document}\maketitle
+\begin{abstract}
+Five copies of each of two matrices admit 252 orders of multiplication. The refined Bessis--Moussa--Villani problem asks how strongly their average trace constrains a particular ordering. We examine the alternating product in dimension three. On one ordered spectral slice the excess of the mean over the alternating trace has a sharp lower bound proportional to the fifth power of the spectral diameter. For independently variable spectra linked by a Householder reflection, every individual word dominates alternation when the square of the reflection parameter is at least two. A single coefficient detects the exact threshold of coefficientwise positivity, and four pure-gap terms identify all cases of equality. Finally, for a simple first spectrum, a complex Hermitian pair has a real representative with the same characteristic pencil and mean trace, and at least as large an alternating trace. These results isolate the effects of scale, relative eigenbasis and complex phase in three distinct comparisons.
+\end{abstract}
+\section{What changes when matrices change places?}
+The trace exponential underlying the quantum partition function led Bessis, Moussa and Villani to ask about complete monotonicity under a positive perturbation. Lieb and Seiringer connected this question to coefficients of a trace polynomial, and Stahl proved the original conjecture \cite{ls,stahl}. Each coefficient sums the traces of products with prescribed multiplicities. A positive sum alone leaves considerable freedom in its individual terms. A natural reference product uses the two factors in strict alternation.
+
+For $3\times3$ positive semidefinite matrices $A,B$, let $\mean(A,B)$ be the arithmetic mean of $\tr W(A,B)$ over the 252 words with five copies of each letter. Write
+\[
+  G(A,B)=\mean(A,B)-\tr((AB)^5).
+\]
+H\"agele's product comparison asks whether $G\ge0$ \cite{haeg}. It strengthens the trace-exponential lower bound of Open Quantum Problem 40 for positive definite inputs \cite{oqp}. Cha and Lee found a counterexample to the separate clustered upper bound \cite{cha}. The relative eigenbasis matters even at fixed spectra. In particular, the example of Hillar and Johnson shows that an individual word with this bidegree can have negative trace \cite{hj}.
+
+\section{Spectral diameter controls the mean gap}
+How much does averaging gain over alternation on a fixed noncommuting orientation? Homogeneity fixes the exponent five. Determining the best constant and all its extremizers requires the actual matrix entries.
+\begin{theorem}[Zhang--Yu--Weng Spectral-Diameter Theorem]\label{th:sharp}
+Let $A=\dg(s,s+x,s+x+y)$ with $s,x,y\ge0$, and set
+\[
+ B_*=\frac{1}{121}\begin{pmatrix}229&-30&96\\-30&210&54\\96&54&287\end{pmatrix}.
+\]
+Then $B_*$ has eigenvalues $1,2,3$ and
+\[
+ G(A,B_*)\ \ge\ \frac{4299809774490}{181561972207}\,(x+y)^5 .
+\]
+Equality holds precisely when $y=0$ and $sx=0$. In particular, the nonscalar ray $A=\dg(0,x,x)$, $x>0$, attains the constant at positive diameter.
+\end{theorem}
+The right side depends only on the spectral diameter of $A$. At $A=\dg(1,2,3)$ both spectra are simple. The triangle products of the off-diagonal entries in the two alternate eigenbases are both negative. Diagonal sign changes preserve that product. Thus the usual explanation by nonnegative closed-walk weights in either eigenbasis does not settle this example.
+
+\begin{proof}
+Use the integer matrix $B=121B_*$. Set $S_{00}=I$ and $S_{ij}=AS_{i-1,j}+BS_{i,j-1}$, with missing terms zero. Partitioning by the first letter gives $252\mean(A,B)=\tr S_{55}$. Subtract $252\tr((AB)^5)$ and expand in $(s,x,y)$. All coefficients containing $s$ are nonnegative. The coefficients at $s=0$, in descending powers of $x$, are
+\[
+\begin{array}{rrr}
+154793151881640 &805597094700000&1852106883979680\\
+2016410456445120&1067272711544520&222321916970640 .
+\end{array}
+\]
+Entry $j$ ($j=0,\ldots,5$) is at least $154793151881640\binom5j$. The first entry is equal. In the residual polynomial all coefficients are nonnegative. The coefficients of $y^5$ and $s^3x^2$ are respectively $67528765089000$ and $684543075289920$. Equality therefore forces $y=0$ and $sx=0$. Direct substitution proves the converse. Dividing by $252\cdot121^5$ gives the displayed fraction. The file \emph{Chamber.lean} checks the entire recurrence, the eighteen-term polynomial, the coefficient comparison and the attaining ray. To recover the spectrum, the columns of $F=\left(\begin{smallmatrix}7&-6&6\\6&9&2\\-6&2&9\end{smallmatrix}\right)$ have squared length 121 and are mutually orthogonal, and $B=F\dg(1,2,3)F^\top$.
+\end{proof}
+
+\section{Every word on a reflection family}
+Let $D(a)=\dg(a_0,a_0+a_1,a_0+a_1+a_2)$ for a triple of nonnegative gaps. Independently choose $b$ of the same kind. Define
+\[
+  v=(t,1,1)^\top,\quad Q_t=I-\frac{2vv^\top}{t^2+2},
+  \qquad A=D(a),\qquad B=Q_tD(b)Q_t^\top .
+\]
+Changing $t$ to $-t$ changes the matrices by a simultaneous diagonal sign conjugation. The fixed matrix of Theorem~\ref{th:sharp} agrees up to diagonal sign conjugation with the choice $t=3$, $b=(1,1,1)$.
+
+\begin{theorem}[Zhang--Yu--Weng Alternation Theorem]\label{th:words}
+For $t^2\ge2$, every word $W$ of bidegree $(5,5)$ satisfies
+\[
+                   \tr W(A,B)\ \ge\ \tr((AB)^5).
+\]
+For every nonalternating cyclic class, equality holds precisely when $AB=BA$. For $t^2>2$ this requires a scalar factor. At $t^2=2$ one additional locus appears, namely $a_2=b_2=0$.
+\end{theorem}
+\begin{proof}
+By cyclicity write the word as $A^{e_1}B\cdots A^{e_5}B$ with $e_i\ge0$, $\sum e_i=5$. Rotation of the five gaps gives 26 classes. The polynomial
+\[
+  (t^2+2)^{10}\big[\tr W-\tr((AB)^5)\big]
+   =\sum_{k,\alpha,\beta} C_{k\alpha\beta}(W)(t^2-2)^k a^\alpha b^\beta
+\]
+has degree at most ten in $t^2$. Indeed the numerator of the reflected $B$ has degree at most four in $t$, and the trace is even. Both gap triples have homogeneous degree five. There are $11\cdot21\cdot21$ slots per cyclic class. The supplied integer table has 77,468 positive entries and all other entries zero. Only the alternating class has an identically zero table. At $k=0$ every other class already has a positive coefficient with $\alpha_0=\beta_0=0$. This proves the inequality and strictness for positive upper gaps. The four pure-gap terms below settle the full equality statement.
+
+The table can be certified without trusting its generator. Set $a_0=b_0=1$ and evaluate $t=0,\ldots,10$ and $(a_1,a_2),(b_1,b_2)\in\{(i,j)\in\mathbb N^2:i+j\le5\}$. The triangular nodes determine every bivariate polynomial of total degree at most five, since the basis $\binom{x}{i}\binom{y}{j}$ gives a triangular evaluation matrix with diagonal one. The eleven values of $t^2$ are distinct. Homogeneity restores the general offsets, including zero. All 126,126 comparisons between the table and direct products of integer matrices hold on this grid. The archive includes the full table and a short independent checker.
+\end{proof}
+
+\paragraph{Zhang--Yu--Weng Reflection Threshold Formula.}
+For the averaged gap itself an especially simple coefficient is
+\[
+ [a_0^3 a_1a_2 b_0^3 b_1b_2]\,G
+     =\frac{800}{3}\frac{t^4(t^2-2)}{(t^2+2)^4}.
+\]
+Here is a shorter way to obtain the coefficient. In $A=a_0I+X$ and $B=b_0I+Y$, retain two occurrences each of $X,Y$. There are 100 selections in each word. In the word average, two thirds of these selections have trace $\tr(X^2Y^2)$, by uniform relative ordering. In the alternating word exactly 50 have this trace. Indeed the number with alternating residual order is $\frac52\sum_{j=1}^4 j(5-j)=50$. The resulting coefficient of $a_0^3b_0^3$ is $(25/3)\|XY-YX\|_F^2$. Substitution of the two spectral increments on each side gives the displayed rational function; the averaged certificate independently checks the identity. It is negative throughout $0<t^2<2$. At $t=0$ the two matrices commute. Hence every coefficient of the averaged gap in the six spectral gaps is nonnegative exactly when $t=0$ or $t^2\ge2$. This boundary describes the coefficient test. The sign of the gap below the threshold is a separate question.
+
+\begin{center}\includegraphics[width=.84\linewidth]{../figures/coefficient-plot.pdf}\end{center}
+
+\paragraph{When equality holds.}
+For a nonalternating word let $m<5$ count its cyclic runs of $A$. The four pure increment coefficients alone give the lower bound
+\[
+   \tr W-\tr((AB)^5)\ \geq\
+      \sum_{i,j=1}^2 a_i^5 b_j^5(\lambda_{ij}^m-\lambda_{ij}^5),\quad
+   (\lambda_{ij})=\frac{1}{(u+4)^2}
+   \begin{pmatrix}u^2&u^2+4u+8\\ u^2+4u+8&(u+2)^2\end{pmatrix},
+\]
+where $u=t^2-2\ge0$. Indeed each increment multiplies a rank-two or rank-one spectral projection. For such a pair in dimension three, the two-projection product has at most one eigenvalue strictly between zero and one. That eigenvalue, with its possible endpoint values, is the corresponding $\lambda_{ij}$. Zero and unit eigenvalues make no contribution to the difference. All remaining monomials have nonnegative coefficients. If any two projections with positive weights fail to commute, their term is strictly positive. Otherwise $A$ and $B$ commute and all words have the same trace. This characterizes equality even for degenerate spectra.
+
+\paragraph{Reading the boundary directly.}
+Put $u=t^2-2$. In every nonalternating numerator the coefficients at
+$u^8a_1^5b_1^5$, $a_1^5b_2^5$, $a_2^5b_1^5$ and $a_2^5b_2^5$ have respective lower bounds
+$16$, $32768$, $32768$ and $3072$. Keeping just one copy of each monomial gives a common lower witness $L$. Nonnegative inputs give $L=0$ precisely on the scalar loci or at $u=0,\ a_2=b_2=0$. To check the exceptional locus geometrically, the first and second off-diagonal entries in the third column of $[A,B]$, after multiplication by $(t^2+2)^2$, equal
+\[
+ 2t(a_1+a_2)(u b_1+t^2b_2),\qquad
+ 2t^2 a_2(2b_1+b_2).
+\]
+Vanishing of both entries forces the stated strata. Substitution shows commutation there. Even at the boundary $|t|=\sqrt2$, two nonscalar matrices with only their upper eigenvalues repeated can thus attain equality.
+
+\section{What the characteristic pencil determines}
+The trace of $(AB)^5$ retains phase information that disappears in the characteristic pencil. For the lower-bound test, this remaining freedom points toward a real extremizer.
+\begin{theorem}[Zhang--Yu--Weng Realization Theorem]
+Fix $A=\dg(a,b,c)$ with $0\le a<b<c$. For any Hermitian positive semidefinite $B$ there is a real symmetric positive semidefinite $C$ with the same polynomial $\det(zI+xA+yB)$, the same $\mean$, and $\tr((AC)^5)\ge\tr((AB)^5)$. \end{theorem}
+Thus a real counterexample would exist if a complex one existed in this ordered simple-spectrum setting.
+
+To see the reduction, write $p,q,s$ for the diagonal of $B$, and $U,V,W$ for the squared moduli of entries $23,31,12$. Write $T=2\operatorname{Re}(B_{23}B_{31}B_{12})$. Move $(U,V,W)$ in the direction $(c-b,a-c,b-a)$ and change $T$ by $p\,dU+q\,dV+s\,dW$. Direct expansion preserves the pencil and decreases the second elementary symmetric function of $AB$ at rate $(b-a)(c-b)(c-a)$. At the start $4UVW-T^2\ge0$. When $V$ first reaches zero, this expression is nonpositive. At an intermediate zero real edges with the prescribed squares and product $T/2$ exist. The pencil preserves the spectrum of $B$ and hence its positivity. Its mixed coefficients preserve all symmetrized word traces. At fixed trace and determinant the fifth power sum decreases with the second elementary symmetric function on nonnegative spectra, by Newton's identity. The formal proof \emph{balanced\_real\_representative} includes the equality of the concrete word sums. The cubic pencil parametrization has prior art in Dey \cite{dey}. The endpoint comparison is an application of that geometry.
+
+\paragraph{Verification.}\input{verification-status}
+The unrestricted three-dimensional product comparison remains open in this investigation. AI tools assisted with mathematical exploration, formalization, independent computational checks, literature searches and manuscript preparation.
+
+\begin{thebibliography}{9}
+\bibitem{ls} E.~H. Lieb and R. Seiringer, \emph{Equivalent forms of the Bessis--Moussa--Villani conjecture}, J. Stat. Phys. 115 (2004), 185--190. \href{https://arxiv.org/abs/math-ph/0210027}{Preprint}.
+\bibitem{stahl} H.~R. Stahl, \emph{Proof of the BMV conjecture}, Acta Math. 211 (2013), 255--290. \href{https://arxiv.org/abs/1107.4875}{Preprint}.
+\bibitem{oqp} D. H\"agele, \emph{Refinement of the Bessis--Moussa--Villani conjecture}, Open Quantum Problems, Problem 40, \href{https://oqp.iqoqi.oeaw.ac.at/refinement-of-the-bessis-moussa-villani-conjecture}{Vienna problem collection}.
+\bibitem{haeg} D. H\"agele, \emph{On the lower bound of the refined Bessis--Moussa--Villani conjecture: proof of the cases $S_{6,3}$ and $S_{7,3}$ for $3\times3$ matrices}, \href{https://arxiv.org/abs/2611.00129}{arXiv:2611.00129}, 2026.
+\bibitem{cha} H. Cha and J. Lee, \emph{One-parameter counterexamples to the refined Bessis--Moussa--Villani conjecture}, \href{https://arxiv.org/abs/2603.19927}{arXiv:2603.19927}, 2026.
+\bibitem{hj} C. J. Hillar and C. R. Johnson, \emph{Eigenvalues of words in two positive definite letters}, SIAM J. Matrix Anal. Appl. 23 (2002), 916--928. \href{https://arxiv.org/abs/math/0511411}{arXiv:math/0511411}.
+\bibitem{dey} P. Dey, \emph{Definite determinantal representations of multivariate polynomials}, \href{https://arxiv.org/abs/1708.09557}{arXiv:1708.09557}.
+\end{thebibliography}
+\end{document}
