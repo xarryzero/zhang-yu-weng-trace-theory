@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Cite the manuscript for the mathematical results and the software release for the Lean proofs."
 title: "Zhang–Yu–Weng Trilogy of Tenth-Order Noncommutative Trace Extremality"
 type: software
+doi: "10.5281/zenodo.24592586"
 version: "1.0.0"
 date-released: 2026-11-27
 license: MIT
@@ -26,6 +27,7 @@ keywords:
   - "exact arithmetic"
 preferred-citation:
   type: unpublished
+  doi: "10.5281/zenodo.24592812"
   title: "The Zhang–Yu–Weng Trilogy: Sharp Spectral Bounds, Alternating Extremality and Hermitian Realization in Tenth-Order Noncommutative Trace Theory"
   year: 2026
   authors:

@@ -4,7 +4,7 @@
 
 Kaizhe Zhang, Jialong Yu and Meirui Weng contributed equally and share first authorship.
 
-[Research preprint (PDF)](paper/note.pdf) · [English poster](figures/poster-EN.pdf) · [中文海报](figures/poster-ZH.pdf) · [Lean verification](reports/LEAN_VERIFICATION.md)
+[Zenodo preprint DOI](https://doi.org/10.5281/zenodo.24592812) · [Zenodo software DOI](https://doi.org/10.5281/zenodo.24592586) · [Research preprint (PDF)](paper/note.pdf) · [English poster](figures/poster-EN.pdf) · [中文海报](figures/poster-ZH.pdf) · [Lean verification](reports/LEAN_VERIFICATION.md)
 
 Five copies of each of two matrices can be multiplied in 252 distinct orders. This project asks how the trace of the alternating product compares with those 252 traces when the matrices are positive semidefinite. The three results address restricted configurations and a reduction on a Hermitian pencil. The general three-dimensional (5,5) product bound remains open in this investigation.
 
