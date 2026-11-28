@@ -2,7 +2,7 @@
 
 **Sharp spectral bounds, alternating extremality and Hermitian realization in tenth-order noncommutative trace theory**
 
-Kaizhe Zhang, Jialong Yu and Meirui Weng contributed equally and share first authorship.
+[Kaizhe Zhang](https://orcid.org/0009-0007-5676-122X), Jialong Yu and Meirui Weng contributed equally and share first authorship.
 
 [Zenodo preprint DOI](https://doi.org/10.5281/zenodo.24592812) · [Zenodo software DOI](https://doi.org/10.5281/zenodo.24592586) · [Research preprint (PDF)](paper/note.pdf) · [English poster](figures/poster-EN.pdf) · [中文海报](figures/poster-ZH.pdf) · [Lean verification](reports/LEAN_VERIFICATION.md)
 
